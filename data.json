@@ -1,0 +1,183 @@
+{
+  "workouts": {
+    "A": {
+      "title": "Superiores — peitoral e costas",
+      "items": [
+        [
+          "Supino reto com halteres",
+          3,
+          "6–10",
+          150
+        ],
+        [
+          "Remada baixa neutra",
+          3,
+          "8–10",
+          120
+        ],
+        [
+          "Supino inclinado máquina",
+          3,
+          "8–12",
+          120
+        ],
+        [
+          "Puxada alta pronada",
+          3,
+          "8–12",
+          120
+        ],
+        [
+          "Elevação lateral com halteres",
+          2,
+          "10–15",
+          75
+        ],
+        [
+          "Tríceps na polia",
+          2,
+          "10–12",
+          75
+        ],
+        [
+          "Rosca direta na barra W",
+          2,
+          "8–12",
+          75
+        ]
+      ]
+    },
+    "B": {
+      "title": "Inferiores completos",
+      "items": [
+        [
+          "Agachamento hack",
+          3,
+          "6–10",
+          150
+        ],
+        [
+          "Stiff com halteres",
+          3,
+          "8–10",
+          150
+        ],
+        [
+          "Leg press 45°",
+          3,
+          "10–12",
+          120
+        ],
+        [
+          "Mesa flexora",
+          3,
+          "8–12",
+          90
+        ],
+        [
+          "Cadeira extensora",
+          2,
+          "10–12",
+          90
+        ],
+        [
+          "Cadeira adutora",
+          2,
+          "10–15",
+          75
+        ],
+        [
+          "Panturrilha em pé na máquina",
+          3,
+          "10–15",
+          90
+        ]
+      ]
+    },
+    "C": {
+      "title": "Superiores — costas, ombros e braços",
+      "items": [
+        [
+          "Puxada alta neutra",
+          3,
+          "8–12",
+          120
+        ],
+        [
+          "Desenvolvimento máquina",
+          3,
+          "8–10",
+          120
+        ],
+        [
+          "Remada com apoio peitoral",
+          3,
+          "8–12",
+          120
+        ],
+        [
+          "Supino máquina",
+          2,
+          "8–12",
+          120
+        ],
+        [
+          "Elevação lateral na polia",
+          2,
+          "10–15",
+          75
+        ],
+        [
+          "Voador inverso",
+          2,
+          "10–15",
+          75
+        ],
+        [
+          "Rosca alternada",
+          2,
+          "8–12",
+          75
+        ],
+        [
+          "Tríceps corda",
+          2,
+          "10–12",
+          75
+        ]
+      ]
+    }
+  },
+  "meals": [
+    {
+      "time": "06:30",
+      "name": "Café da manhã",
+      "detail": "Escolha uma opção do plano: fruta + aveia/flocos de milho (35 g) + iogurte (150 g) + whey (30 g). Há substituições de panqueca de banana ou pão com ovos e queijo."
+    },
+    {
+      "time": "10:00",
+      "name": "Lanche da manhã",
+      "detail": "Fruta na quantidade prevista no plano. Opcional se não houver fome; substituição: 4 bolachas Maria."
+    },
+    {
+      "time": "12:00",
+      "name": "Refeição 2 / almoço",
+      "detail": "Carboidrato conforme equivalência do plano + frango (220 g), patinho (200 g) ou filé mignon suíno (225 g). Acrescentar no mínimo 150 g de legumes e folhas. Feijão ou lentilha: 100 g quando houver."
+    },
+    {
+      "time": "15:00",
+      "name": "Lanche 2",
+      "detail": "Pão de forma (2 fatias) + muçarela (1 fatia) + frango desfiado (70 g) ou carne moída magra (56,7 g). O plano também traz substituições."
+    },
+    {
+      "time": "18:00",
+      "name": "Lanche",
+      "detail": "Pão de forma (1 fatia) + doce de leite (30 g). Em dias sem treino, usar a opção de fruta indicada no plano."
+    },
+    {
+      "time": "20:00",
+      "name": "Jantar",
+      "detail": "Frango (250 g), patinho (235 g) ou filé mignon suíno (225 g) + carboidrato equivalente + azeite (10 g) + no mínimo 200 g de legumes e salada. O plano inclui substituições."
+    }
+  ]
+}

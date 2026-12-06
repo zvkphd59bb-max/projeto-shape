@@ -1,0 +1,9 @@
+{
+  "name": "Projeto Shape",
+  "short_name": "Shape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080b0a",
+  "theme_color": "#0b100e",
+  "description": "Acompanhamento de alimentação, treino e evolução."
+}
